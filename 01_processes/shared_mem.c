@@ -24,7 +24,7 @@ int main (void) {
 
 data *p;
 
- pv
+
 
 
 

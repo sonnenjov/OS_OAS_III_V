@@ -1,5 +1,13 @@
+If:
+  PathMatch: .*winapi\.c
 CompileFlags:
   Add:
     - --target=x86_64-w64-mingw32
     - -isystem
     - /usr/x86_64-w64-mingw32/include
+---
+CompileFlags:
+  Add:
+    - -xc
+    - -std=gnu11
+    - -Wall
